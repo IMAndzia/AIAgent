@@ -1,0 +1,9 @@
+langchain
+wikipedia
+langchain-community
+langchain-openai
+langchain-anthropic
+python-dotenv
+pydantic
+
+# A virtual environment is an isolated place where we can install these dependecies and then we can work in this environment for the project.
